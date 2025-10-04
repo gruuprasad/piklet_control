@@ -1,0 +1,20 @@
+ros2_control:
+  ros__parameters:
+    mock_components:
+      type: hardware_interface/MockSystem
+      joints:
+        # Diff drive joints
+        - left_wheel_joint
+        - right_wheel_joint
+
+        # Arm joints (even if not controlled yet)
+        - shoulder_yaw_joint
+        - shoulder_pitch_joint
+        - shoulder_roll_joint
+        - elbow_joint
+        - wrist_joint
+
+      state_interfaces:
+        - position
+      command_interfaces:
+        - position
